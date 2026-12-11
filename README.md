@@ -1,10 +1,15 @@
-# Anthony B — Freelance Cybersecurity & Systems Engineer
+# Anthony, freelancer, Cybersecurity & Systems Engineer
 
 ## Who am I?
 
 After 6 years in software development (Rust, PHP), I switched to
 cybersecurity in 2022. Today I combine both disciplines to deliver
 secure, automated solutions for businesses.
+
+A personal project, [i3status-again][i3status-again], led me to port OpenBSD
+C headers to Rust in the [libc][libc] crate.  
+Porting these headers allowed me to spot and fix [a minor bug][openbsd-contrib]
+in OpenBSD itself.
 
 ## What I do
 
@@ -20,9 +25,6 @@ secure, automated solutions for businesses.
 I use OpenBSD in production for 3+ years. Simplicity, security by default,
 excellent documentation. I love its coherent configuration syntax and
 built-in tools (pf, httpd, relayd, vmm).
-
-Fun fact: OpenSSH is developed by the OpenBSD team, it's installed on
-most Linux distributions you know.
 
 ## Tools & Technologies
 
@@ -41,9 +43,14 @@ most Linux distributions you know.
 ## Open Source
 
 I contribute to various security and systems projects. Check my
-repositories for fish scripts, automation tools, and security utilities.
+repositories for Rust programs, librairies, fish scripts,
+automation tools, and security utilities.
 
 ---
 
 *If you need security audits, OpenBSD migrations, or process automation,
 feel free to reach out via [abosec.fr](https://www.abosec.fr/en/).*
+
+[i3status-again]: https://github.com/nalysius/i3status-again
+[libc]: https://github.com/rust-lang/libc/pulls?q=is%3Apr%20author%3Analysius
+[openbsd-contrib]: https://github.com/openbsd/src/commit/9760210ebc19e2c7bfc9454d051826530dac3738
